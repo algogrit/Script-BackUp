@@ -300,9 +300,6 @@ cd-create-profile
 cd-fix-profile
 cd-iccdump
 cd-it8
-cec-compliance
-cec-ctl
-cec-follower
 certutil
 cfdisk
 c++filt
@@ -353,6 +350,7 @@ cmp
 cmsutil
 cobjnew-bpfcc
 code
+codegraph
 codepage
 code.url-handler
 codex
@@ -391,6 +389,7 @@ cracklib-check
 cracklib-format
 cracklib-packer
 cracklib-unpacker
+crash
 create-cracklib-dict
 c_rehash
 criticalstat-bpfcc
@@ -425,7 +424,6 @@ cut
 cvt
 cvtsudoers
 cwebp
-cx18-ctl
 cygdb
 cython
 cythonize
@@ -464,7 +462,6 @@ debian-distro-info
 deb-systemd-helper
 deb-systemd-invoke
 debugfs
-decode_tm6000
 deja-dup
 delgroup
 delpart
@@ -598,8 +595,6 @@ eject
 elfedit
 enc2xs
 encguess
-enchant-2
-enchant-lsmod-2
 enosys
 env
 envsubst
@@ -1096,7 +1091,6 @@ hp-info
 hp-levels
 hp-logcapture
 hp-makeuri
-hp-pkservice
 hp-plugin
 hp-plugin-ubuntu
 hp-probe
@@ -1253,7 +1247,6 @@ iptables-translate
 iptables-xml
 iptunnel
 irb
-ir-ctl
 irqtop
 isadump
 isaset
@@ -1270,7 +1263,6 @@ istanbul
 isympy
 iucode-tool
 iucode_tool
-ivtv-ctl
 iwconfig
 iwevent
 iwgetid
@@ -1331,6 +1323,7 @@ kbdinfo
 kbd_mode
 kbdrate
 kbxutil
+kdump-config
 kernel-install
 kerneloops
 kerneloops-submit
@@ -1628,6 +1621,8 @@ m4
 machinectl
 make
 makeconv
+makedumpfile
+makedumpfile-R.pl
 make-first-existing-target
 make-ssl-cert
 man
@@ -1659,7 +1654,6 @@ mdig
 mdir
 mdmon
 mdu
-media-ctl
 mediainfo
 melt
 melt-7
@@ -1775,6 +1769,7 @@ ncursesw6-config
 neqn
 netaddr
 netcat
+netconsole-om0.sh
 netkey-tool
 netplan
 netqtop-bpfcc
@@ -1902,7 +1897,6 @@ od
 oem-getlogs
 offcputime-bpfcc
 offwaketime-bpfcc
-ollama
 om-token-pcscd
 on_ac_power
 onig-config
@@ -1921,7 +1915,6 @@ opensnoop.bt
 openssl
 openvpn
 openvt
-open-webui
 opldecode
 opt
 opt-18
@@ -2019,6 +2012,7 @@ pgrep
 phpcalls-bpfcc
 phpflow-bpfcc
 phpstat-bpfcc
+pi
 pic
 pico
 piconv
@@ -2347,7 +2341,6 @@ rdma
 rdmaucma-bpfcc
 rdmsr
 rdoc
-rds-ctl
 readahead-bpfcc
 readelf
 readlink
@@ -2556,7 +2549,6 @@ slabratetop-bpfcc
 slabtop
 slattach
 sleep
-slirp4netns
 slogin
 slxdecode
 smartctl
@@ -2629,6 +2621,7 @@ statsnoop.bt
 stdbuf
 strace
 strace-log-merge
+strata
 streamzip
 strings
 strip
@@ -2965,10 +2958,6 @@ uuidparse
 uv
 uvx
 uz
-v4l2-compliance
-v4l2-ctl
-v4l2-dbg
-v4l2-sysfs-path
 vainfo
 validlocale
 varlinkctl

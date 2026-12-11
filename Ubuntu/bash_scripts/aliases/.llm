@@ -28,3 +28,5 @@ alias gemini-commit='\agy --model "Gemini 3.1 Pro (High)" --add-dir "$(pwd)" --d
 alias gclaude='\agy --model claude-opus-4-6-thinking --add-dir "$(pwd)" -i "/plan"'
 alias gclaude-easy='\agy --model claude-sonnet-4-6 --add-dir "$(pwd)" -i "/plan"'
 alias gclaude-commit='\agy --model "Claude Sonnet 4.6 (Thinking)" --add-dir "$(pwd)" --dangerously-skip-permissions -i "review and commit"'
+
+alias pi-commit='pi -ne --provider strata --model qwen4-35b-a3b-ud-iq4_xs "review and commit"'

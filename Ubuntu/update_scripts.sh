@@ -140,10 +140,7 @@ ruby -e '`echo $PATH`.strip.split(":").uniq.each {|path| puts `ls "#{path}"`}' |
 ruby -e '`echo $PATH`.strip.split(":").uniq.each {|path| puts `ls "#{path}"`}' | sort | uniq | xargs -n 1 which -a | xargs -n 1 md5sum > executables_digest.list 2> /dev/null | echo "completed listing execs with digest"
 
 echo "\033[1;31mSyncing tools...\033[0m"
-./tool-sync/ollama/update-and-sync.sh
-
-echo "\033[1;31mGetting ollama models list...\033[0m"
-ollama list > ollama.list
+# ./tool-sync/ollama/update-and-sync.sh
 
 unalias cp
 unalias rm
@@ -151,11 +148,6 @@ unalias rm
 # Remove silently
 rm bash_scripts/aliases/.*_secret
 rm -rf bash_scripts/third_party
-
-echo "\033[1;31mRefreshing ollama models list...\033[0m"
-ollama list | awk 'NR>1 {print $1}' | xargs -n 1 ollama pull
-ollama list | awk '{print $1, $2, $3}' | sort > ollama.list
-ollama list | awk 'NR>1 {sum += $3} END {print "Total Size: " sum " GB"}'
 
 echo "\033[1;31mUpgrade Open WebUI...\033[0m"
 if command -v pipx >/dev/null 2>&1; then

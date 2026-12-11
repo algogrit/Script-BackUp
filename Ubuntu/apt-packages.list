@@ -140,6 +140,7 @@ iproute2
 iputils-ping
 jq
 kbd
+kdump-tools
 kerneloops
 kexec-tools
 kmod
@@ -291,7 +292,7 @@ npm
 ntfs-3g
 nvidia-container-toolkit
 nvidia-cuda-toolkit
-nvidia-driver-570
+nvidia-driver-620-open
 obs-backgroundremoval
 openprinting-ppds
 opensc

@@ -2,7 +2,6 @@ alsa-lib
 autoconf
 autoenv
 bash
-berkeley-db@5
 brotli
 bzip2
 ca-certificates
@@ -21,7 +20,6 @@ glib
 graphite2
 harfbuzz
 helm
-icu4c@78
 icu4c@79
 jpeg-turbo
 kind
@@ -74,7 +72,6 @@ ripgrep
 softhsm
 sqlite
 temporal
-unzip
 util-linux
 uv
 webp
